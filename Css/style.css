@@ -1,0 +1,42 @@
+body{
+    font-family: "Instrument Serif", serif;
+    
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #6F6F6F;
+    color: white;
+}
+header nav ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 2vw;
+}
+.JJ{
+    margin: 10px;
+
+}
+.JJ h1, .JJ p, header ul li{
+    padding: 10px;
+}
+.JennyJason h2{
+    font-size: 10rem;
+    text-align: center;
+    font-family: "Inria Serif", serif;
+}
+.cnvt div{
+    background-image: url(virginia-lackinger-JV0y2YgXJcY-unsplash\ 1.png);
+    width: 100%;
+    height: 10vh;
+    
+}
+.cnvt p{
+    font-size: 2rem;
+    text-align: center;
+    margin: 5px;
+}
